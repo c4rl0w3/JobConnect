@@ -1,0 +1,41 @@
+site_name: JobConnect System User Manual
+site_description: User manual for the JobConnect job matching and endorsement system
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+plugins:
+  - search
+  - print-site
+nav:
+  - Home: index.md
+  - Front Matter:
+      - Acknowledgment: front-acknowledgment.md
+      - Preface: front-preface.md
+      - Vision, Mission and Objectives: front-vmgo.md
+      - Policies and Guidelines: front-policies.md
+  - Manual:
+      - '1. System Architecture and Overview': 01-architecture.md
+      - '2. Installation and Configuration Guide': 02-installation.md
+      - '3. Core Operations and User Instructions': 03-operations.md
+      - '4. Administration and User Management': 04-administration.md
+      - '5. Troubleshooting, Diagnostics, and Error Codes': 05-troubleshooting.md
+      - '6. Appendices and Glossary': 06-glossary-support.md
+  - Back Matter:
+      - 'References': references.md
+      - 'Appendix A: Database Tables': appendix-a-database.md
+      - 'Appendix B: Usability Test Form and Results': appendix-b-usability.md
+      - 'Appendix C: Readability Report': appendix-c-readability.md
+      - 'Appendix D: Document Control and Revision History': appendix-d-revisions.md
+      - 'Appendix E: Evaluation Rubric': appendix-e-rubric.md
