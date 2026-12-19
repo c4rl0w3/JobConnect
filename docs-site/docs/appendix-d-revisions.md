@@ -7,6 +7,6 @@ Table 15. Revision history
 | **Version** | **Date**      | **Author**       | **Change**                                                                                                  |
 |-------------|---------------|------------------|-------------------------------------------------------------------------------------------------------------|
 | 2.0         | December 2026 | Phoenix Firewall | Manual for system version 2.0. Revised to meet the college formatting guidelines and the evaluation rubric. |
-|             |               |                  |                                                                                                             |
+| 2.1         | December 2026 | Phoenix Firewall | Sections 3.3.4, 3.3.7 and 3.3.9 corrected after the desk check in Appendix B.2. Added Tables 13a and 13b.   |
 |             |               |                  |                                                                                                             |
 
