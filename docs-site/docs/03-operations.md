@@ -176,7 +176,7 @@ Figure 9. Jobs list
 
 - Click **Close** (4) when a company stops hiring. Click **Reopen** to open it again.
 
-A job becomes **Filled** when the number of Hired PWDs reaches its vacancies.
+A job becomes **Filled** when the number of Hired PWDs reaches its vacancies. A Filled job has no **Close** or **Reopen** button. To reopen it, click **Edit** and raise the **Vacancies**.
 
 ### 3.3.5 Matching Job Seekers to Jobs
 
@@ -257,7 +257,9 @@ Figure 13. Endorsement letter
 
 2.  To leave out the disability type and PWD ID number, click **Hide disability details** (2 on the letter).
 
-3.  Click **Print letter** (1), then give the letter to the company.
+3.  The button changes to **Show disability details**. Click it to put the details back.
+
+4.  Click **Print letter** (1), then give the letter to the company.
 
 ### 3.3.8 Recording the Company Decision
 
@@ -295,7 +297,7 @@ Figure 15. Status result with a masked name
 
 3.  If two records have the same name, enter your birthdate and click **Check status**.
 
-**Note:** A logged-in staff member sees the Dashboard instead of the Home page. Log out first to use the public status check.
+**Note:** A logged-in staff member sees the Dashboard instead of the Home page. Log out first to use the public status check. After 10 searches in 10 minutes, the page asks you to wait a few minutes.
 
 Table 6. Meaning of each status
 
